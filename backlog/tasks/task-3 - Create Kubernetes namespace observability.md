@@ -1,6 +1,6 @@
 id: task-3
 title: "Create Kubernetes namespace observability"
-status: "To Do"
+status: "Done"
 depends_on: ["task-1"]
 created: 2025-08-21
 updated: 2025-08-21
@@ -11,14 +11,17 @@ Create the dedicated Kubernetes namespace `observability` to host Loki, Promtail
 
 ## Acceptance Criteria
 
-- [ ] Namespace `observability` exists and is Active (`kubectl get ns observability`)
-- [ ] Operation is idempotent (no failure if namespace already present)
-- [ ] Namespaced installs for Helm charts will target `observability` (documented command examples)
-- [ ] Namespace creation step referenced in README Quickstart
+- [x] Namespace `observability` exists and is Active (`kubectl get ns observability`)
+- [x] Operation is idempotent (no failure if namespace already present)
+- [x] Namespaced installs for Helm charts will target `observability` (documented command examples)
+- [x] Namespace creation step referenced in README Quickstart
 
 ## Session History
 
-<!-- Update as work progresses -->
+- Documented an idempotent namespace creation command (`kubectl get namespace observability || kubectl create namespace observability`).
+- Added a helper script (`scripts/ensure_observability_namespace.sh`) to automate the idempotent namespace creation flow.
+- Ensured all Helm deployment instructions target the `observability` namespace.
+- Linked the namespace creation step directly in the README Quickstart workflow.
 
 ## Decisions Made
 
@@ -26,7 +29,8 @@ Create the dedicated Kubernetes namespace `observability` to host Loki, Promtail
 
 ## Files Modified
 
-- None (ticket creation only)
+- README.md (namespace instructions added)
+- scripts/ensure_observability_namespace.sh (new file)
 
 ## Blockers
 
@@ -39,9 +43,4 @@ Create the dedicated Kubernetes namespace `observability` to host Loki, Promtail
 
 ## Notes
 
-Example commands to be added in README Quickstart:
-
-```shell
-kubectl create namespace observability  # or: kubectl get ns observability || kubectl create ns observability
-kubectl get ns observability
-```
+- Namespace commands are now documented in the README Quickstart for reuse across tickets.

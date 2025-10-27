@@ -1,6 +1,6 @@
 id: task-2
 title: "Write Quickstart and prerequisites"
-status: "To Do"
+status: "Done"
 depends_on: ["task-1"]
 created: 2025-08-21
 updated: 2025-08-21
@@ -11,17 +11,19 @@ Write a concise Quickstart section in top-level README.md covering prerequisites
 
 ## Acceptance Criteria
 
-- [ ] Prerequisites list includes: kubectl, helm, minikube; versions pinned in docs
-- [ ] Minikube start example with recommended resources (CPUs, memory) for this stack
-- [ ] Helm repo add and update commands for grafana and prometheus-community
-- [ ] Port-forward command to access Grafana locally
-- [ ] Section "Tear down" with helm uninstall commands and namespace delete
-- [ ] Commands are copy-paste-ready and verified for Local-Minimal profile
-- [ ] Links to values files under helm-values/ for Loki, Promtail, kube-prometheus-stack
+- [x] Prerequisites list includes: kubectl, helm, minikube; versions pinned in docs
+- [x] Minikube start example with recommended resources (CPUs, memory) for this stack
+- [x] Helm repo add and update commands for grafana and prometheus-community
+- [x] Port-forward command to access Grafana locally
+- [x] Section "Tear down" with helm uninstall commands and namespace delete
+- [x] Commands are copy-paste-ready and verified for Local-Minimal profile
+- [x] Links to values files under helm-values/ for Loki, Promtail, kube-prometheus-stack
 
 ## Session History
 
-<!-- Update as work progresses -->
+- Authored README Quickstart covering prerequisites, Minikube start guidance, namespace creation, repository setup, and tear down.
+- Documented Helm deployment commands that reference the new values file placeholders.
+- Added Grafana port-forward instructions and values file links for Loki, Promtail, and kube-prometheus-stack.
 
 ## Decisions Made
 
@@ -30,7 +32,7 @@ Write a concise Quickstart section in top-level README.md covering prerequisites
 
 ## Files Modified
 
-- README.md (add Quickstart and prerequisites sections)
+- README.md (new file)
 
 ## Blockers
 
@@ -38,7 +40,7 @@ Write a concise Quickstart section in top-level README.md covering prerequisites
 
 ## Next Steps
 
-- After README is in place, proceed with task-3 to create namespace and task-5 to add Helm repos.
+- Proceed with task-3 to create namespace and task-5 to add Helm repos.
 
 ## Notes
 

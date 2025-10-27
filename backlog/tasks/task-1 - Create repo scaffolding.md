@@ -1,6 +1,6 @@
 id: task-1
 title: "Create repo scaffolding for observability stack"
-status: "To Do"
+status: "Done"
 depends_on: []
 created: 2025-08-21
 updated: 2025-08-21
@@ -11,16 +11,18 @@ Create the repository structure for Local-Minimal profile to organize Helm value
 
 ## Acceptance Criteria
 
-- [ ] Directory helm-values/ exists (with placeholder README.md)
-- [ ] Directory dashboards/ exists (with placeholder README.md)
-- [ ] Directory alerts/ exists (with placeholder README.md)
-- [ ] Directory docs/ exists (with placeholder README.md)
-- [ ] Directory scripts/ exists (with placeholder README.md)
-- [ ] Conform to naming standards in AGENTS.md (NS-01)
+- [x] Directory helm-values/ exists (with placeholder README.md)
+- [x] Directory dashboards/ exists (with placeholder README.md)
+- [x] Directory alerts/ exists (with placeholder README.md)
+- [x] Directory docs/ exists (with placeholder README.md)
+- [x] Directory scripts/ exists (with placeholder README.md)
+- [x] Conform to naming standards in AGENTS.md (NS-01)
 
 ## Session History
 
-<!-- Update as work progresses -->
+- Created scaffolding directories with README placeholders for alerts, dashboards, docs, helm values, and scripts.
+- Added placeholder chart values structure to support downstream tasks.
+- Introduced an idempotent namespace helper script within the scripts directory.
 
 ## Decisions Made
 
@@ -29,7 +31,15 @@ Create the repository structure for Local-Minimal profile to organize Helm value
 
 ## Files Modified
 
-- None yet (ticket creation).
+- alerts/README.md (new file)
+- dashboards/README.md (new file)
+- docs/README.md (new file)
+- helm-values/README.md (new file)
+- helm-values/loki/values-local-minimal.yaml (new file)
+- helm-values/promtail/values-local-minimal.yaml (new file)
+- helm-values/kube_prometheus_stack/values-local-minimal.yaml (new file)
+- scripts/README.md (new file)
+- scripts/ensure_observability_namespace.sh (new file)
 
 ## Blockers
 
@@ -37,8 +47,8 @@ Create the repository structure for Local-Minimal profile to organize Helm value
 
 ## Next Steps
 
-- Implement this scaffolding.
-- Then continue with task-2 for README Quickstart.
+- Proceed with task-2 to document the Quickstart workflow.
+- Reference this scaffolding when adding values, dashboards, and alerts in follow-up tickets.
 
 ## Notes
 
